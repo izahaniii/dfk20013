@@ -1,0 +1,24 @@
+LA1C RESULTS — Plain HTML vs Bootstrap
+Name / class:NURUL IZAHANI AZ ZAHRA BINTI MOHAMMAD ADIB/DIT2C
+
+Part     | What changed with Bootstrap        | Classes that did it
+Buttons  |   color changes                    | bootstrap
+Card     |   berbentuk kotak                  |bootstrap
+Table    |      lebih tersusun                |bootstrap
+Grid     | with images and more organized     |bootstrap
+Navbar   | hamburger button on phone          |bootstrap
+Alert    | popup hilang                       |bootstrap
+Modal    |     keluar popup                   |bootstrap
+
+At phone width (375 px):
+- Plain blocks     :did not adjust according to the device
+- Bootstrap blocks :hamburger button
+
+Parts that needed Bootstrap JavaScript (bootstrap.bundle.min.js):
+interactive components
+
+Which classes made the biggest difference, and why?
+Bootstrap.Changes the entire code to be more interactive.
+
+One situation where Bootstrap might not be the best choice:
+highly custom design.
