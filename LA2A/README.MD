@@ -1,7 +1,7 @@
 # Info JTMK — pelan laman web
 
-- Nama:
-- No. pendaftaran:
+- Nama:NURUL IZAHANI AZ ZAHRA BINTI MOHAMMAD ADIB
+- No. pendaftaran:10DIT26F1502
 - Tema: Info JTMK (Jabatan Teknologi Maklumat & Komunikasi, Politeknik Balik Pulau)
 
 ## Halaman
